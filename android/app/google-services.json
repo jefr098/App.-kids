@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "491181805894",
+    "project_id": "fiestakids-f0b0e",
+    "storage_bucket": "fiestakids-f0b0e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:491181805894:android:7a54f650e8921c676c5547",
+        "android_client_info": {
+          "package_name": "com.example.fiestakids"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLibjEFtEBOR7N8NuvZJM7SmHvrI2vbQQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:491181805894:android:a1a1dd4ac96848546c5547",
+        "android_client_info": {
+          "package_name": "com.example.kids"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLibjEFtEBOR7N8NuvZJM7SmHvrI2vbQQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

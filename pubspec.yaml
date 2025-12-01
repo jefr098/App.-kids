@@ -1,0 +1,54 @@
+name: kids
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI Base
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2
+  intl: ^0.19.0
+  table_calendar: ^3.1.2
+  url_launcher: ^6.3.0
+
+  # Firebase
+  firebase_core: ^3.5.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.2
+  firebase_storage: ^12.3.1
+  firebase_messaging: ^15.0.4
+  
+  pdf: ^3.11.1
+  printing: ^5.12.0
+  path_provider: ^2.1.2
+  flutter_launcher_icons: ^0.14.1
+  font_awesome_flutter: ^10.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  adaptive_icon_background: "#7C4DFF"
+  adaptive_icon_foreground: "assets/images/logo.png"
+  image_path: "assets/images/logo.png"
+    
